@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(python -m pytest:*)",
+      "Bash(git add:*)",
+      "Bash(git reset:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nAdd clickable source links with lesson URLs and project documentation\n\n- Enhanced source tracking to include lesson links in search results\n- Added Source model to API response for structured source data\n- Added CLAUDE.md with development commands and architecture overview\n- Added PROJECT_OUTLINE.md for project documentation\n- Added test directory structure\n- Added run.bat for Windows compatibility\n- Removed .env.example \\(no longer needed\\)\n\n🤖 Generated with [Claude Code]\\(https://claude.com/claude-code\\)\n\nCo-Authored-By: Claude Sonnet 4.5 <noreply@anthropic.com>\nEOF\n\\)\")"
+    ]
+  }
+}
